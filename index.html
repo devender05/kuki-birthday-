@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Kuki 🦋 | A Gift From Your Brother</title>
+<meta name="description" content="A cinematic birthday surprise for Bharti 'Kuki' Garg, made with endless love by her brother.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <svg class="preloader-butterfly" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <g fill="#dba876"><path d="M12 12 C 4 2, -2 6, 4 12 C -2 18, 4 22, 12 12 Z"/></g>
+    <g fill="#f4bfce"><path d="M12 12 C 20 2, 26 6, 20 12 C 26 18, 20 22, 12 12 Z"/></g>
+  </svg>
+  <div class="preloader-text">unwrapping something beautiful…</div>
+  <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
+</div>
+
+<div id="cursor-glow"></div>
+<div id="ambient-layer"></div>
+<canvas id="fx-canvas" class="fx-canvas"></canvas>
+
+<!-- NAV -->
+<nav id="site-nav">
+  <div class="nav-brand">Kuki ✦ 17</div>
+  <button id="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#letter">Letter</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#wishes">Wishes</a></li>
+    <li><a href="#timeline">Timeline</a></li>
+    <li><a href="#cake-section">Cake</a></li>
+    <li><a href="#surprise-section">Surprise</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div id="hero-bg"></div>
+  <div id="hero-photo"></div>
+  <div id="hero-vignette"></div>
+  <div id="hero-content">
+    <span class="hero-eyebrow">4th August · A Day Worth Celebrating</span>
+    <h1 class="hero-title">
+      Happy Birthday
+      <span class="script">Bharti Garg</span>
+    </h1>
+    <p class="hero-nickname">my forever favourite person, Kuki 🦋</p>
+
+    <div class="hero-meta">
+      <span>Monday</span><span class="dot">•</span>
+      <span>4 August</span><span class="dot">•</span>
+      <span>2026</span>
+    </div>
+
+    <div class="hero-age-badge">
+      <span class="hero-age-num">turning <span id="turning-num">17</span></span>
+      <span class="hero-age-label">years of you</span>
+    </div>
+
+    <div class="hero-countdown" id="countdown-wrap">
+      <div class="countdown-label">Counting Down To Her Special Day</div>
+      <div class="countdown-grid">
+        <div class="countdown-unit"><div class="countdown-num" id="cd-days">00</div><div class="countdown-unit-label">Days</div></div>
+        <div class="countdown-unit"><div class="countdown-num" id="cd-hours">00</div><div class="countdown-unit-label">Hours</div></div>
+        <div class="countdown-unit"><div class="countdown-num" id="cd-mins">00</div><div class="countdown-unit-label">Mins</div></div>
+        <div class="countdown-unit"><div class="countdown-num" id="cd-secs">00</div><div class="countdown-unit-label">Secs</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span>Scroll</span>
+    <div class="scroll-mouse"></div>
+  </div>
+</section>
+
+<!-- LETTER -->
+<section id="letter">
+  <div class="container letter-wrap">
+    <span class="section-label reveal">A Letter To You</span>
+    <h2 class="section-title reveal">Some words <em>from my heart</em> to yours</h2>
+    <div class="letter-body reveal reveal-delay-1">
+      <p><span class="drop">M</span>y dearest Kuki, I don't think any birthday message can truly hold everything I feel for you, but I wanted to try anyway — because you deserve to have it written down, somewhere you can come back to whenever you need reminding of how loved you are. From the noisy, chaotic, wonderful days of growing up in the same house to who you are becoming today, I have watched you turn into someone genuinely remarkable, and I could not be prouder to call you my sister.</p>
+      <p>I still remember the little things — your laugh that fills up an entire room, the way you fight for what you believe in, the way you care for everyone around you before you even think of yourself. You have a warmth about you that people are drawn to, and a quiet strength that I know will carry you through anything life puts in front of you. Watching you grow, year after year, has been one of the greatest privileges of my life.</p>
+      <p>Today, as you turn seventeen, I want you to know that every single year with you has been a gift. The arguments over silly things, the inside jokes no one else understands, the way we can sit in complete silence and still feel completely understood — these are the things I hold onto. Family isn't just something we were born into; it's something we've built, moment by moment, and you are one of its most precious parts.</p>
+      <p>So here is my birthday wish for you: may you always know your own worth, even on days when the world makes it hard to see. May you chase every dream you have without fear, and may you find people in life who love you exactly the way you deserve to be loved — fiercely and without condition. May your years ahead be filled with success you've earned, health that never wavers, laughter that never runs out, and love that finds you in the most unexpected, beautiful ways.</p>
+      <p>Khushiyan hazar mile tumhe, har raah aasaan ho, aur jo bhi sapne dekhe ho, woh sab sach ho jayein. You are loved beyond measure — today, and every single day after this one.</p>
+    </div>
+    <p class="letter-signoff reveal">— with endless love, your brother</p>
+  </div>
+</section>
+
+<!-- TYPEWRITER STRIP -->
+<section style="padding: 60px 0; text-align:center; background: var(--bg-plum-2);">
+  <p id="typewriter-line" data-text="Here's to the girl who lights up every room she walks into." style="font-family: var(--serif); font-style: italic; font-size: clamp(1.2rem,3vw,2rem); color: var(--gold-soft); min-height: 1.6em;"></p>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery-section">
+  <div class="container">
+    <div class="gallery-header">
+      <span class="section-label reveal">Frames Worth Keeping Forever</span>
+      <h2 class="section-title reveal">Your <em>Memory</em> Gallery</h2>
+      <p class="section-sub reveal">Every photo tells a little piece of your story. Tap any frame to see it full-screen — more memories will keep joining this wall.</p>
+    </div>
+
+    <div class="category-tabs reveal">
+      <button class="tab-btn active" data-cat="all">All</button>
+      <button class="tab-btn" data-cat="portraits">Beautiful Portraits</button>
+      <button class="tab-btn" data-cat="selfies">Best Selfies</button>
+      <button class="tab-btn" data-cat="family">Family Moments</button>
+      <button class="tab-btn" data-cat="celebrations">Special Celebrations</button>
+      <button class="tab-btn" data-cat="recent">Recent Photos</button>
+    </div>
+
+    <div class="masonry" id="masonry">
+      <div class="masonry-item reveal" data-cat="portraits" data-src="photo6.jpeg" data-caption="Golden Hour Grace">
+        <img src="photo6.jpeg" alt="Bharti in an elegant portrait" loading="lazy">
+        <div class="masonry-caption"><span class="cap-title">Golden Hour Grace</span><span class="cap-sub">Beautiful Portrait</span></div>
+      </div>
+
+      <div class="masonry-item reveal" data-cat="selfies" data-src="photo7.jpeg" data-caption="Sangeet Look">
+        <img src="photo7.jpeg" alt="Bharti's sangeet look selfie" loading="lazy">
+        <div class="masonry-caption"><span class="cap-title">Sangeet Look</span><span class="cap-sub">Best Selfie</span></div>
+      </div>
+
+      <div class="masonry-item reveal" data-cat="celebrations" data-src="photo1.jpeg" data-caption="Getting-Ready Diaries">
+        <img src="photo1.jpeg" alt="Getting ready collage" loading="lazy">
+        <div class="masonry-caption"><span class="cap-title">Getting-Ready Diaries</span><span class="cap-sub">Special Celebration</span></div>
+      </div>
+
+      <div class="masonry-item reveal" data-cat="recent" data-src="photo3.jpeg" data-caption="Under The Fairy Lights">
+        <img src="photo3.jpeg" alt="Bharti under event lights" loading="lazy">
+        <div class="masonry-caption"><span class="cap-title">Under The Fairy Lights</span><span class="cap-sub">Recent Photo</span></div>
+      </div>
+
+      <div class="masonry-item reveal" data-cat="family" data-src="photo2.jpeg" data-caption="Silly Moments, Real Love">
+        <img src="photo2.jpeg" alt="Family moment" loading="lazy">
+        <div class="masonry-caption"><span class="cap-title">Silly Moments, Real Love</span><span class="cap-sub">Family Moment</span></div>
+      </div>
+
+      <div class="masonry-item reveal" data-cat="recent" data-src="photo5.jpeg" data-caption="Dancing Under The Stars">
+        <img src="photo5.jpeg" alt="Bharti at an evening celebration" loading="lazy">
+        <div class="masonry-caption"><span class="cap-title">Dancing Under The Stars</span><span class="cap-sub">Recent Photo</span></div>
+      </div>
+
+      <div class="masonry-item reveal" data-cat="family" data-src="photo4.jpeg" data-caption="Cousins & Giggles">
+        <img src="photo4.jpeg" alt="Family group photo" loading="lazy">
+        <div class="masonry-caption"><span class="cap-title">Cousins & Giggles</span><span class="cap-sub">Family Moment</span></div>
+      </div>
+
+      <div class="masonry-item reveal" data-cat="celebrations" data-src="photo9.jpeg" data-caption="The Whole Gang">
+        <img src="photo9.jpeg" alt="Group celebration photo" loading="lazy">
+        <div class="masonry-caption"><span class="cap-title">The Whole Gang</span><span class="cap-sub">Special Celebration</span></div>
+      </div>
+
+      <div class="masonry-item reveal" data-cat="family" data-src="photo8.jpeg" data-caption="Cheerful Company">
+        <img src="photo8.jpeg" alt="Bharti with family" loading="lazy">
+        <div class="masonry-caption"><span class="cap-title">Cheerful Company</span><span class="cap-sub">Family Moment</span></div>
+      </div>
+
+      <div class="masonry-item reveal" data-cat="celebrations" data-src="photo10.jpeg" data-caption="Sangeet Night Squad">
+        <img src="photo10.jpeg" alt="Group photo at sangeet night" loading="lazy">
+        <div class="masonry-caption"><span class="cap-title">Sangeet Night Squad</span><span class="cap-sub">Special Celebration</span></div>
+      </div>
+
+      <div class="masonry-item more-card reveal">
+        <div class="plus">+</div>
+        <p>More childhood &amp; recent memories are joining this wall soon</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+  <button class="lb-close" id="lb-close">✕</button>
+  <button class="lb-nav lb-prev" id="lb-prev">‹</button>
+  <img id="lb-img" src="" alt="Full screen memory">
+  <button class="lb-nav lb-next" id="lb-next">›</button>
+  <div class="lb-cap" id="lb-cap"></div>
+</div>
+
+<!-- CAROUSEL / SLIDESHOW -->
+<section id="carousel-section">
+  <div class="container">
+    <div class="gallery-header">
+      <span class="section-label reveal">Play It Like A Movie</span>
+      <h2 class="section-title reveal">Your <em>Slideshow</em> Moments</h2>
+    </div>
+    <div class="carousel-track-wrap reveal">
+      <div class="carousel-track" id="carousel-track">
+        <div class="carousel-slide">
+          <img src="photo6.jpeg" alt="Slide 1">
+          <div class="carousel-text">
+            <span class="section-label">01 · Portrait</span>
+            <h3 class="section-title" style="font-size:1.8rem;">Golden Hour Grace</h3>
+            <p class="section-sub">Some pictures don't need a caption — they just need to be looked at, slowly.</p>
+          </div>
+        </div>
+        <div class="carousel-slide">
+          <img src="photo9.jpeg" alt="Slide 2">
+          <div class="carousel-text">
+            <span class="section-label">02 · Celebration</span>
+            <h3 class="section-title" style="font-size:1.8rem;">The Whole Gang</h3>
+            <p class="section-sub">Surrounded by the people who make celebrations feel like home.</p>
+          </div>
+        </div>
+        <div class="carousel-slide">
+          <img src="photo7.jpeg" alt="Slide 3">
+          <div class="carousel-text">
+            <span class="section-label">03 · Selfie</span>
+            <h3 class="section-title" style="font-size:1.8rem;">Sangeet Look</h3>
+            <p class="section-sub">That effortless glow that shows up in every single frame.</p>
+          </div>
+        </div>
+        <div class="carousel-slide">
+          <img src="photo10.jpeg" alt="Slide 4">
+          <div class="carousel-text">
+            <span class="section-label">04 · Night Out</span>
+            <h3 class="section-title" style="font-size:1.8rem;">Sangeet Night</h3>
+            <p class="section-sub">Lights, laughter, and a night none of you will forget.</p>
+          </div>
+        </div>
+        <div class="carousel-slide">
+          <img src="photo3.jpeg" alt="Slide 5">
+          <div class="carousel-text">
+            <span class="section-label">05 · Recent</span>
+            <h3 class="section-title" style="font-size:1.8rem;">Under The Fairy Lights</h3>
+            <p class="section-sub">Standing tall, glowing bright, exactly where you belong.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-controls">
+      <button id="carousel-prev">‹</button>
+      <button id="carousel-next">›</button>
+    </div>
+    <div class="carousel-dots" id="carousel-dots"></div>
+  </div>
+</section>
+
+<!-- WISHES -->
+<section id="wishes">
+  <div class="container">
+    <div class="gallery-header">
+      <span class="section-label reveal">Words For The Birthday Girl</span>
+      <h2 class="section-title reveal">Wishes, Blessings <em>&amp; Quotes</em></h2>
+      <p class="section-sub reveal">Every kind of wish, for every side of you.</p>
+    </div>
+
+    <div class="wishes-tabs reveal">
+      <button class="tab-btn wishes-tab-btn active" data-wish="blessings">Blessings</button>
+      <button class="tab-btn wishes-tab-btn" data-wish="sweet">Sweet &amp; Cute</button>
+      <button class="tab-btn wishes-tab-btn" data-wish="emotional">Emotional</button>
+      <button class="tab-btn wishes-tab-btn" data-wish="inspiring">Inspiring</button>
+      <button class="tab-btn wishes-tab-btn" data-wish="funny">Funny</button>
+      <button class="tab-btn wishes-tab-btn" data-wish="quotes">Quotes</button>
+    </div>
+
+    <div class="wish-category-group wishes-grid active" id="wg-blessings">
+      <div class="wish-card reveal"><span class="wish-icon">🌸</span><p>May every prayer whispered for you find its way to the sky and come back a hundred times more beautiful.</p><span class="wish-tag">Blessing</span></div>
+      <div class="wish-card reveal reveal-delay-1"><span class="wish-icon">🕊️</span><p>May peace live in your heart, strength walk beside you, and blessings follow you everywhere you go.</p><span class="wish-tag">Blessing</span></div>
+      <div class="wish-card reveal reveal-delay-2"><span class="wish-icon">✨</span><p>May this new year of your life be wrapped in good health, endless good news, and quiet, steady happiness.</p><span class="wish-tag">Blessing</span></div>
+    </div>
+
+    <div class="wish-category-group wishes-grid" id="wg-sweet">
+      <div class="wish-card reveal"><span class="wish-icon">🦋</span><p>You're the kind of sweet that doesn't fade — like sugar in warm milk, you make everything around you softer.</p><span class="wish-tag">Sweet</span></div>
+      <div class="wish-card reveal reveal-delay-1"><span class="wish-icon">🎀</span><p>Happy Birthday to the human version of a warm hug and your favourite comfort song, on repeat.</p><span class="wish-tag">Cute</span></div>
+      <div class="wish-card reveal reveal-delay-2"><span class="wish-icon">🍰</span><p>May your birthday be as sweet as the icing you always sneak off the cake first.</p><span class="wish-tag">Cute</span></div>
+    </div>
+
+    <div class="wish-category-group wishes-grid" id="wg-emotional">
+      <div class="wish-card reveal"><span class="wish-icon">💗</span><p>Watching you grow up has been one of the quiet joys of my life — happy birthday to my favourite person to love.</p><span class="wish-tag">Emotional</span></div>
+      <div class="wish-card reveal reveal-delay-1"><span class="wish-icon">🌙</span><p>No matter how far life takes us, you will always be my home. Happy Birthday, Kuki.</p><span class="wish-tag">Emotional</span></div>
+      <div class="wish-card reveal reveal-delay-2"><span class="wish-icon">🤍</span><p>Some bonds don't need words to be understood — ours is one of them. I'm endlessly grateful for you.</p><span class="wish-tag">Emotional</span></div>
+    </div>
+
+    <div class="wish-category-group wishes-grid" id="wg-inspiring">
+      <div class="wish-card reveal"><span class="wish-icon">🌟</span><p>Never shrink yourself to fit anyone's comfort. The world needs exactly how big you dream.</p><span class="wish-tag">Inspiring</span></div>
+      <div class="wish-card reveal reveal-delay-1"><span class="wish-icon">🚀</span><p>This year, chase the goals that scare you a little — that's usually a sign they're worth chasing.</p><span class="wish-tag">Inspiring</span></div>
+      <div class="wish-card reveal reveal-delay-2"><span class="wish-icon">🔥</span><p>You carry more strength than you give yourself credit for. Keep going, keep growing.</p><span class="wish-tag">Inspiring</span></div>
+    </div>
+
+    <div class="wish-category-group wishes-grid" id="wg-funny">
+      <div class="wish-card reveal"><span class="wish-icon">😂</span><p>Happy Birthday to the only person who can finish my sentences and my snacks without asking.</p><span class="wish-tag">Funny</span></div>
+      <div class="wish-card reveal reveal-delay-1"><span class="wish-icon">🎉</span><p>Another year older, still refuses to admit when she's wrong. Never change (okay, a little).</p><span class="wish-tag">Funny</span></div>
+      <div class="wish-card reveal reveal-delay-2"><span class="wish-icon">🥳</span><p>Warning: birthday girl may become slightly more dramatic about getting her way today. Proceed with cake.</p><span class="wish-tag">Funny</span></div>
+    </div>
+
+    <div class="wish-category-group wishes-grid" id="wg-quotes">
+      <div class="wish-card reveal"><span class="wish-icon">👭</span><p>"A sister is a little bit of childhood that can never be lost."</p><span class="wish-tag">Sister Quote</span></div>
+      <div class="wish-card reveal reveal-delay-1"><span class="wish-icon">🏡</span><p>"Family is not an important thing, it's everything."</p><span class="wish-tag">Family Quote</span></div>
+      <div class="wish-card reveal reveal-delay-2"><span class="wish-icon">🌻</span><p>"Growing up with a sibling like you means I never had to face life alone."</p><span class="wish-tag">Family Quote</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+  <div class="container">
+    <div class="gallery-header">
+      <span class="section-label reveal">A Journey Worth Retelling</span>
+      <h2 class="section-title reveal">Your <em>Story</em> So Far</h2>
+    </div>
+    <div class="timeline-vine"></div>
+    <div class="timeline-list">
+      <div class="t-item">
+        <div class="t-side"></div>
+        <div class="t-node"></div>
+        <div class="t-content">
+          <span class="t-year">4 August 2009</span>
+          <h3 class="t-title">The Day You Arrived</h3>
+          <p class="t-desc">The day our family got a little louder, a little brighter, and a lot more complete.</p>
+        </div>
+      </div>
+      <div class="t-item">
+        <div class="t-content">
+          <span class="t-year">Early Years</span>
+          <h3 class="t-title">Childhood Wonders</h3>
+          <p class="t-desc">Scraped knees, shared secrets, and a laugh that could be heard three rooms away.</p>
+        </div>
+        <div class="t-node"></div>
+        <div class="t-side"></div>
+      </div>
+      <div class="t-item">
+        <div class="t-side"></div>
+        <div class="t-node"></div>
+        <div class="t-content">
+          <span class="t-year">School Days</span>
+          <h3 class="t-title">Growing & Learning</h3>
+          <p class="t-desc">New friends, new report cards, and a personality that only got bolder with every grade.</p>
+        </div>
+      </div>
+      <div class="t-item">
+        <div class="t-content">
+          <span class="t-year">Teenage Years</span>
+          <h3 class="t-title">Finding Your Voice</h3>
+          <p class="t-desc">Watching you figure out who you are has been one of the best front-row seats of my life.</p>
+        </div>
+        <div class="t-node"></div>
+        <div class="t-side"></div>
+      </div>
+      <div class="t-item">
+        <div class="t-side"></div>
+        <div class="t-node"></div>
+        <div class="t-content">
+          <span class="t-year">Present Day</span>
+          <h3 class="t-title">This Beautiful Chapter</h3>
+          <p class="t-desc">Turning 17 — more graceful, more confident, and more you than ever before.</p>
+        </div>
+      </div>
+      <div class="t-item">
+        <div class="t-content">
+          <span class="t-year">What's Ahead</span>
+          <h3 class="t-title">Future Dreams</h3>
+          <p class="t-desc">Here's to every dream still waiting to unfold — may they all find their way to you.</p>
+        </div>
+        <div class="t-node"></div>
+        <div class="t-side"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAKE -->
+<section id="cake-section">
+  <div class="container cake-wrap">
+    <span class="section-label reveal">Make A Wish</span>
+    <h2 class="section-title reveal">Blow Out <em>Your Candle</em></h2>
+    <svg class="cake-svg reveal" viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="100" cy="160" rx="80" ry="14" fill="#3d1c6e"/>
+      <rect x="35" y="110" width="130" height="50" rx="10" fill="#f4bfce"/>
+      <rect x="35" y="110" width="130" height="14" rx="7" fill="#faf4ea"/>
+      <rect x="45" y="80" width="110" height="40" rx="10" fill="#dba876"/>
+      <rect x="45" y="80" width="110" height="12" rx="6" fill="#f7dca8"/>
+      <rect x="98" y="55" width="4" height="26" fill="#f7dca8"/>
+      <g class="smoke" id="smoke">
+        <circle cx="100" cy="45" r="4" fill="#cfc4de" opacity="0.6"/>
+        <circle cx="103" cy="38" r="3" fill="#cfc4de" opacity="0.4"/>
+      </g>
+      <path class="flame" id="flame" d="M100 40 C 96 32, 100 24, 100 18 C 104 24, 108 32, 100 40 Z" fill="#f2ca88"/>
+      <circle cx="70" cy="130" r="4" fill="#c39bef"/>
+      <circle cx="90" cy="135" r="4" fill="#f4bfce"/>
+      <circle cx="115" cy="130" r="4" fill="#dba876"/>
+      <circle cx="135" cy="135" r="4" fill="#c39bef"/>
+    </svg>
+    <button class="surprise-btn reveal" id="blow-btn" style="margin-top:26px;">Blow The Candle</button>
+    <p class="cake-hint reveal">click to make a wish for the year ahead</p>
+    <p class="cake-message" id="cake-message">Whatever you wished for — I hope it finds you. 🤍</p>
+  </div>
+</section>
+
+<!-- LIVE CLOCK -->
+<section id="clock-bar">
+  <div id="live-clock">00:00:00</div>
+  <div id="live-date">Loading date…</div>
+</section>
+
+<!-- SURPRISE -->
+<section id="surprise-section">
+  <div class="container">
+    <span class="section-label reveal">One Last Thing</span>
+    <h2 class="section-title reveal">There's A <em>Surprise</em> Waiting</h2>
+    <p class="section-sub reveal" style="margin: 0 auto 40px;">Press the button below — but only when you're ready for all the feelings.</p>
+    <button class="surprise-btn reveal" id="surprise-btn">✨ Tap For Your Surprise ✨</button>
+  </div>
+</section>
+
+<div id="surprise-overlay">
+  <div class="surprise-inner" id="surprise-inner">
+    <h2>Happy Birthday, Kuki 🦋</h2>
+    <p>If you're reading this, it means the surprise worked. This whole website — every photo, every word, every little animation — exists because you deserve to feel celebrated, not just today, but always. Thank you for being the kind of sister who makes home feel like home. I love you more than any message could ever say. Here's to seventeen and every beautiful year after it. 🤍✨</p>
+    <button class="surprise-close" id="surprise-close">Close</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-name">Bharti "Kuki" Garg</div>
+  <div class="footer-line">4 August 2009 · This little corner of the internet was built just for you.</div>
+  <div class="footer-love">Made with endless love by your brother ❤️</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
